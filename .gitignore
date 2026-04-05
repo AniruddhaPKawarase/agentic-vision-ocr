@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+output/
+/tmp/
+*.png
+*.log
+batch_state.json
+*.rar
+Mechanical/
+tests/test_pdfs/
+test.json
